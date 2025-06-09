@@ -1,0 +1,3 @@
+[submodule "modules/tidal"]
+	path = modules/tidal
+	url = https://github.com/v1sc3ra/orpheusdl-tidal
