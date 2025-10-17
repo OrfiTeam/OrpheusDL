@@ -58,6 +58,10 @@ Follow these steps to get a local copy of Orpheus up and running:
    ```
 4. Enter your credentials in `config/settings.json`
 
+5. Optionally install modules for specific music streaming services:
+   OrpheuDL itself does not include any service like Qobuz. In order to use Qobuz you would need to install the according module: https://github.com/OrfiDev/orpheusdl-qobuz
+    as well. Afterwards you will get a settings.json and can use Qobuz properly.
+
 <!-- USAGE EXAMPLES -->
 ## Usage
 
